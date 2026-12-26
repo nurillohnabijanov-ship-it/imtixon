@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NARGIZA ATELYE — Nafislik har bir chokda! | Premium tikuvchilik va parda dizayn studiyasi</title>
+  <meta name="description" content="NARGIZA ATELYE — ayollar ko‘ylaklari tikish, individual o‘lcham asosida kiyim tayyorlash, zamonaviy pardalar tikish va interyer uchun parda dizaynlarini yaratish studiyasi." />
+  <meta name="keywords" content="Nargiza Atelye, tikuvchilik studiyasi, ayollar ko‘ylaklari, individual tikuv, pardalar, interyer dizayn, atlas adras liboslar, to‘y liboslari, Andijon atelye" />
+  <meta property="og:title" content="NARGIZA ATELYE — Nafislik har bir chokda!" />
+  <meta property="og:description" content="Sizning o‘lchamingiz, sizning uslubingiz. 100+ ko‘ylak va 60+ parda namunalari." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Playfair+Display:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/admin.css" />
+</head>
+<body>
+
+  <!-- Premium Loading Screen -->
+  <div id="na-loader" class="na-loader" aria-label="Yuklanmoqda">
+    <div class="na-loader__emblem">NA</div>
+    <div class="na-loader__brand">Nargiza Atelye</div>
+    <div class="na-loader__slogan">Nafislik har bir chokda!</div>
+    <div class="na-loader__bar"><span></span></div>
+  </div>
+
+  <!-- Top Announcement Bar -->
+  <div class="na-topbar">
+    Individual o‘lcham asosida mukammal tikuv <span>✦</span> Bepul dizayner maslahati <span>✦</span> O‘zbekiston bo‘ylab yetkazib berish
+  </div>
+
+  <!-- Sticky Navbar -->
+  <header class="na-header">
+    <div class="container na-nav">
+      <a href="#bosh-sahifa" class="na-logo" aria-label="Nargiza Atelye bosh sahifa">
+        <div class="na-logo__mark">NA</div>
+        <div class="na-logo__text">
+          <span class="na-logo__name" id="brand-name-nav">NARGIZA ATELYE</span>
+          <span class="na-logo__sub">Haute Couture &amp; Interyer</span>
+        </div>
+      </a>
+
+      <ul class="na-menu">
+        <li><a href="#bosh-sahifa" class="is-active">Bosh sahifa</a></li>
+        <li><a href="#koylaklar">Ko‘ylaklar</a></li>
+        <li><a href="#pardalar">Pardalar</a></li>
+        <li><a href="#biz-haqimizda">Biz haqimizda</a></li>
+        <li><a href="#galereya">Galereya</a></li>
+        <li><a href="#aloqa">Aloqa</a></li>
+      </ul>
+
+      <div class="na-actions">
+        <button type="button" class="icon-btn" id="btn-open-search" title="Qidiruv" aria-label="Qidiruv">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        </button>
+        <button type="button" class="icon-btn" id="btn-open-fav" title="Sevimlilar" aria-label="Sevimlilar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          <span class="badge-count" id="badge-fav">0</span>
+        </button>
+        <button type="button" class="icon-btn" id="btn-open-cart" title="Savatcha" aria-label="Savatcha">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="badge-count" id="badge-cart">0</span>
+        </button>
+        <button type="button" class="btn btn--gold na-nav-cta" id="btn-nav-order">Buyurtma berish</button>
+        <button type="button" class="icon-btn na-burger" id="btn-burger" aria-label="Menyu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Navigation -->
+  <div class="mobile-nav" id="mobile-nav">
+    <div class="mobile-nav__backdrop"></div>
+    <div class="mobile-nav__panel">
+      <div style="display:flex; justify-content:space-between; align-items:center;">
+        <span style="font-family:var(--font-serif); font-size:22px; letter-spacing:0.14em;">NARGIZA</span>
+        <button type="button" class="icon-btn" id="btn-close-mobile">✕</button>
+      </div>
+      <ul class="mobile-nav__links">
+        <li><a href="#bosh-sahifa">Bosh sahifa</a></li>
+        <li><a href="#koylaklar">Ko‘ylaklar</a></li>
+        <li><a href="#olcham">Individual o‘lcham</a></li>
+        <li><a href="#pardalar">Pardalar</a></li>
+        <li><a href="#kalkulyator">Parda hisoblagich</a></li>
+        <li><a href="#galereya">Galereya</a></li>
+        <li><a href="#biz-haqimizda">Biz haqimizda</a></li>
+        <li><a href="#aloqa">Aloqa</a></li>
+      </ul>
+      <div style="margin-top:auto; display:flex; flex-direction:column; gap:10px;">
+        <button type="button" class="btn btn--gold btn--block" onclick="document.getElementById('mobile-nav').classList.remove('is-open'); NAApp.openCheckout('Umumiy buyurtma');">Buyurtma berish</button>
+        <button type="button" class="btn btn--outline btn--block" data-open-admin>Admin panel</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- HERO SLIDER -->
+  <section id="bosh-sahifa" class="hero">
+    <!-- Slide 1 -->
+    <div class="hero-slide is-active">
+      <img class="hero-slide__bg" src="assets/images/hero-couture.jpg" alt="Nargiza Atelye — nafis libos va atelye" />
+      <div class="hero-slide__veil"></div>
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-kicker">Premium Tikuvchilik va Dizayn Studiyasi</div>
+          <h1 class="hero-title" id="hero-main-title">Nafislik — <em>har bir chokda</em></h1>
+          <p class="hero-subtitle" id="hero-main-subtitle">Sizning o‘lchamingiz, sizning uslubingiz. Ko‘ylak va pardalar buyurtma asosida tikiladi.</p>
+          <div class="hero-actions">
+            <a href="#koylaklar" class="btn btn--primary">Ko‘ylaklarni ko‘rish</a>
+            <a href="#kalkulyator" class="btn btn--outline">Parda buyurtma qilish</a>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat"><strong id="stat-dresses-count">104+</strong><span>Ko‘ylak modellari</span></div>
+            <div class="hero-stat"><strong id="stat-curtains-count">63+</strong><span>Parda namunalari</span></div>
+            <div class="hero-stat"><strong>10+ yil</strong><span>Tikuvchilik tajribasi</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="hero-slide">
+      <img class="hero-slide__bg" src="assets/images/hero-curtains.jpg" alt="Zamonaviy va klassik pardalar" />
+      <div class="hero-slide__veil"></div>
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-kicker">Interyer Tekstil &amp; Parda Dizayni</div>
+          <h2 class="hero-title">Uyingizga <em>iliq nafosat</em> baxsh eting</h2>
+          <p class="hero-subtitle">Shiftdan polgacha mukammal uzunlikdagi klassik, zamonaviy, tul va blackout pardalar — aniq hisoblagich va o‘rnatish xizmati bilan.</p>
+          <div class="hero-actions">
+            <a href="#pardalar" class="btn btn--primary">Pardalar katalogi</a>
+            <a href="#kalkulyator" class="btn btn--outline">Narx hisoblash</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="hero-slide">
+      <img class="hero-slide__bg" src="assets/images/hero-national.jpg" alt="Atlas va adras milliy liboslar" />
+      <div class="hero-slide__veil"></div>
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-kicker">Milliy Meros &amp; Zamonaviy Kutyure</div>
+          <h2 class="hero-title">Atlas va adras — <em>yangi talqinda</em></h2>
+          <p class="hero-subtitle">Farg‘ona vodiysining tabiiy ipak va abrbandi matolaridan individual o‘lcham asosida eksklyuziv liboslar yaratamiz.</p>
+          <div class="hero-actions">
+            <a href="#koylaklar" class="btn btn--primary">Milliy kolleksiya</a>
+            <a href="#olcham" class="btn btn--outline">O‘lcham yuborish</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-controls">
+      <button type="button" class="hero-arrow" id="hero-prev" aria-label="Oldingi slayd">‹</button>
+      <div class="hero-dots">
+        <button type="button" class="hero-dot is-active" aria-label="Slayd 1"></button>
+        <button type="button" class="hero-dot" aria-label="Slayd 2"></button>
+        <button type="button" class="hero-dot" aria-label="Slayd 3"></button>
+      </div>
+      <button type="button" class="hero-arrow" id="hero-next" aria-label="Keyingi slayd">›</button>
+    </div>
+  </section>
+
+  <!-- XIZMATLAR KATEGORIYASI -->
+  <section class="section section--white">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">Bizning Yo‘nalishlar</div>
+        <h2 class="section-title">Xizmatlar kategoriyasi</h2>
+        <p class="section-desc">Har bir mijoz uchun alohida eskiz, tanlangan mato va yuksak tikuvchilik mahorati.</p>
+        <div class="ornament">✦</div>
+      </div>
+
+      <div class="services-grid">
+        <a href="#koylaklar" class="service-card reveal">
+          <img src="assets/images/dress-champagne.jpg" alt="Ayollar ko‘ylaklari" />
+          <div class="service-card__body">
+            <div class="service-card__num">01 — KOLLEKSIYA</div>
+            <h3 class="service-card__title">Ayollar ko‘ylaklari</h3>
+            <p class="service-card__desc">Kundalik, klassik, bayram, milliy, atlas/adras va to‘y liboslaridan 100 dan ortiq nafis modellar.</p>
+            <span class="btn btn--outline-gold btn--sm">Ko‘rish →</span>
+          </div>
+        </a>
+
+        <a href="#pardalar" class="service-card reveal">
+          <img src="assets/images/curtain-sheer-tulle.jpg" alt="Zamonaviy pardalar" />
+          <div class="service-card__body">
+            <div class="service-card__num">02 — INTERYER</div>
+            <h3 class="service-card__title">Zamonaviy pardalar</h3>
+            <p class="service-card__desc">Mehmonxona, yotoqxona, oshxona va bolalar xonasi uchun 60 dan ortiq premium parda dizaynlari.</p>
+            <span class="btn btn--outline-gold btn--sm">Ko‘rish →</span>
+          </div>
+        </a>
+
+        <a href="#olcham" class="service-card reveal">
+          <img src="assets/images/atelier-draping.jpg" alt="Individual tikuv xizmatlari" />
+          <div class="service-card__body">
+            <div class="service-card__num">03 — BESPOKE</div>
+            <h3 class="service-card__title">Individual tikuv xizmatlari</h3>
+            <p class="service-card__desc">Sizning aniq o‘lchamlaringiz (sm) va shaxsiy didingiz asosida noldan eksklyuziv libos yaratish.</p>
+            <span class="btn btn--outline-gold btn--sm">O‘lcham kiritish →</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- AYOLLAR KO‘YLAKLARI (104+ models) -->
+  <section id="koylaklar" class="section section--cream">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">Atelier Kolleksiya</div>
+        <h2 class="section-title">Ayollar ko‘ylaklari</h2>
+        <p class="section-desc">8 ta nafis yo‘nalishda 100 dan ortiq buyurtma asosida tikiladigan eksklyuziv modellar.</p>
+        <div class="ornament">✦</div>
+      </div>
+
+      <div class="catalog-toolbar">
+        <div class="filter-tabs" id="dress-filter-tabs"></div>
+        <div class="catalog-controls">
+          <div class="catalog-count" id="dress-count">Yuklanmoqda...</div>
+          <div class="catalog-inputs">
+            <input type="search" id="dress-search" class="input-lux" placeholder="Ko‘ylak yoki mato qidirish..." />
+            <select id="dress-sort" class="select-lux">
+              <option value="featured">Tavsiya etilgan</option>
+              <option value="price-asc">Arzondan qimmatga</option>
+              <option value="price-desc">Qimmatdan arzonga</option>
+              <option value="name">Alifbo bo‘yicha</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-grid" id="dress-grid"></div>
+      <div class="load-more-wrap">
+        <button type="button" class="btn btn--outline" id="dress-load-more">Yana ko‘rsatish</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- INDIVIDUAL O‘LCHAM OLISH -->
+  <section id="olcham" class="section section--white">
+    <div class="container">
+      <div class="measure-split">
+        <div class="measure-visual reveal">
+          <img src="assets/images/atelier-draping.jpg" alt="Individual o‘lcham olish jarayoni" />
+          <div class="measure-visual__tag">
+            <div style="font-size:11px; letter-spacing:0.18em; text-transform:uppercase; color:var(--gold-dark); font-weight:700;">Mukammal o‘tirish kafolati</div>
+            <p style="margin:6px 0 0; font-size:13.5px; color:var(--brown);">Kiritilgan barcha santimetrdagi o‘lchovlar to‘g‘ridan-to‘g‘ri buyurtmangizga biriktiriladi va bosh usta nazoratida bichiladi.</p>
+          </div>
+        </div>
+
+        <div class="measure-card reveal">
+          <div class="eyebrow" style="margin-bottom:8px;">Bespoke Service</div>
+          <h2 class="section-title" style="font-size:38px; text-align:left; margin-bottom:10px;">Individual o‘lcham olish</h2>
+          <p style="color:var(--brown-muted); font-size:14.5px; margin:0 0 18px;">Standart razmerni tanlang yoki o‘zingizning aniq santimetrdagi o‘lchovlaringizni kiriting.</p>
+
+          <div class="mode-switch">
+            <button type="button" class="is-active" data-sec-mode="custom">Individual o‘lcham (sm)</button>
+            <button type="button" data-sec-mode="standard">Standart razmer</button>
+          </div>
+
+          <form id="section-measure-form">
+            <div id="sec-size-standard" style="display:none;">
+              <div class="size-pills">
+                <button type="button" class="size-pill" data-sec-size="XS">XS</button>
+                <button type="button" class="size-pill" data-sec-size="S">S</button>
+                <button type="button" class="size-pill is-active" data-sec-size="M">M</button>
+                <button type="button" class="size-pill" data-sec-size="L">L</button>
+                <button type="button" class="size-pill" data-sec-size="XL">XL</button>
+                <button type="button" class="size-pill" data-sec-size="XXL">XXL</button>
+              </div>
+            </div>
+
+            <div id="sec-size-custom">
+              <div class="measure-grid">
+                <div class="field"><label for="sm-bust">Ko‘krak aylanasi (sm)</label><input id="sm-bust" type="number" class="input-lux" placeholder="88" min="60" max="160" /></div>
+                <div class="field"><label for="sm-waist">Bel aylanasi (sm)</label><input id="sm-waist" type="number" class="input-lux" placeholder="66" min="45" max="150" /></div>
+                <div class="field"><label for="sm-hips">Son aylanasi (sm)</label><input id="sm-hips" type="number" class="input-lux" placeholder="94" min="65" max="170" /></div>
+                <div class="field"><label for="sm-shoulder">Yelka kengligi (sm)</label><input id="sm-shoulder" type="number" class="input-lux" placeholder="38" min="30" max="60" /></div>
+                <div class="field"><label for="sm-sleeve">Yeng uzunligi (sm)</label><input id="sm-sleeve" type="number" class="input-lux" placeholder="58" min="15" max="85" /></div>
+                <div class="field"><label for="sm-length">Ko‘ylak uzunligi (sm)</label><input id="sm-length" type="number" class="input-lux" placeholder="135" min="60" max="185" /></div>
+                <div class="field"><label for="sm-height">Bo‘y (sm)</label><input id="sm-height" type="number" class="input-lux" placeholder="168" min="130" max="205" /></div>
+                <div class="field"><label for="sm-color">Istalgan rang</label><input id="sm-color" type="text" class="input-lux" placeholder="Masalan: Fil suyagi" /></div>
+              </div>
+            </div>
+
+            <div class="field" style="margin-top:14px;">
+              <label for="sm-model">Qaysi model / uslubni xohlaysiz?</label>
+              <input id="sm-model" type="text" class="input-lux" placeholder="Masalan: Yengli shampan satin oqshom libosi" />
+            </div>
+
+            <button type="submit" class="btn btn--gold btn--block" style="margin-top:20px;">O‘lchamlarni buyurtmaga biriktirish →</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARDALAR KATALOGI (63+ models) -->
+  <section id="pardalar" class="section section--beige">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">Interyer Tekstil</div>
+        <h2 class="section-title">Pardalar katalogi</h2>
+        <p class="section-desc">9 ta interyer toifasida 60 dan ortiq klassik, zamonaviy, tul va blackout pardalar kolleksiyasi.</p>
+        <div class="ornament">✦</div>
+      </div>
+
+      <div class="catalog-toolbar">
+        <div class="filter-tabs" id="curtain-filter-tabs"></div>
+        <div class="catalog-controls">
+          <div class="catalog-count" id="curtain-count">Yuklanmoqda...</div>
+          <div class="catalog-inputs">
+            <input type="search" id="curtain-search" class="input-lux" placeholder="Parda yoki mato qidirish..." />
+            <select id="curtain-sort" class="select-lux">
+              <option value="featured">Tavsiya etilgan</option>
+              <option value="price-asc">Arzondan qimmatga</option>
+              <option value="price-desc">Qimmatdan arzonga</option>
+              <option value="name">Alifbo bo‘yicha</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-grid" id="curtain-grid"></div>
+      <div class="load-more-wrap">
+        <button type="button" class="btn btn--outline" id="curtain-load-more">Yana ko‘rsatish</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARDA O‘LCHASH VA NARX HISOBLAGICH -->
+  <section id="kalkulyator" class="section section--white">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">Interaktiv Hisoblagich</div>
+        <h2 class="section-title">Parda o‘lchash va narx hisoblash</h2>
+        <p class="section-desc">Deraza o‘lchamlarini kiriting — umumiy mato sarfi va yakuniy narx avtomatik hisoblanadi.</p>
+        <div class="ornament">✦</div>
+      </div>
+
+      <div class="calc-wrapper reveal">
+        <div class="calc-panel">
+          <h3 style="font-family:var(--font-serif); font-size:28px; margin:0 0 18px;">Deraza parametrlari</h3>
+          <div class="calc-grid">
+            <div class="field">
+              <label for="calc-width">Deraza kengligi (m)</label>
+              <input id="calc-width" type="number" step="0.1" min="0.5" max="20" value="3.2" class="input-lux" />
+            </div>
+            <div class="field">
+              <label for="calc-height">Parda balandligi (m)</label>
+              <input id="calc-height" type="number" step="0.1" min="0.5" max="7" value="2.8" class="input-lux" />
+            </div>
+            <div class="field">
+              <label for="calc-count">Derazalar soni</label>
+              <input id="calc-count" type="number" min="1" max="30" value="1" class="input-lux" />
+            </div>
+          </div>
+
+          <div class="calc-grid calc-grid--2">
+            <div class="field">
+              <label for="calc-fabric">Mato turi</label>
+              <select id="calc-fabric" class="select-lux"></select>
+            </div>
+            <div class="field">
+              <label for="calc-model">Parda modeli va burama</label>
+              <select id="calc-model" class="select-lux"></select>
+            </div>
+          </div>
+
+          <div class="field" style="margin-top:16px;">
+            <label>Parda rangi</label>
+            <div class="color-swatches" id="calc-colors" style="margin-top:8px;"></div>
+          </div>
+
+          <div style="background:var(--bg-ivory); border:1px dashed var(--border-gold); border-radius:12px; padding:14px 16px; margin-top:20px; font-size:12.5px; color:var(--brown);">
+            <strong>Eslatma:</strong> Narxlar va burama koeffitsiyentlari admin paneldan boshqariladi. Yakuniy o‘lchov bepul usta tashrifidan so‘ng tasdiqlanadi.
+          </div>
+        </div>
+
+        <aside class="calc-summary">
+          <div style="font-size:11px; letter-spacing:0.22em; text-transform:uppercase; color:var(--gold-light);">Hisoblash Natijasi</div>
+          <h3>Sizning pardangiz</h3>
+          <ul class="calc-rows">
+            <li><span>Deraza maydoni</span><strong id="calc-res-window">—</strong></li>
+            <li><span>Umumiy mato sarfi</span><strong id="calc-res-area">—</strong></li>
+            <li><span>Tanlangan mato</span><strong id="calc-res-fabric">—</strong></li>
+            <li><span>Model va koeffitsiyent</span><strong id="calc-res-model">—</strong></li>
+            <li><span>Rang</span><strong id="calc-res-color">—</strong></li>
+            <li><span>Birlik narxi</span><strong id="calc-res-unit">—</strong></li>
+            <li><span>Tikish xizmati</span><strong id="calc-res-sewing">—</strong></li>
+          </ul>
+          <div class="calc-total">
+            <small>Yakuniy taxminiy narx</small>
+            <strong id="calc-res-total">—</strong>
+          </div>
+          <div style="display:flex; flex-direction:column; gap:10px;">
+            <button type="button" class="btn btn--gold btn--block" id="calc-add-cart">Savatchaga qo‘shish</button>
+            <button type="button" class="btn btn--outline-gold btn--block" id="calc-order-now">Darhol buyurtma berish</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALEREYA -->
+  <section id="galereya" class="section section--cream">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">Portfolio &amp; Jarayon</div>
+        <h2 class="section-title">Nargiza Atelye Galereyasi</h2>
+        <p class="section-desc">Tayyor liboslar, tikuv jarayonlari, mato namunalari va hashamatli interyerlar — kattalashtirish uchun rasm ustiga bosing.</p>
+        <div class="ornament">✦</div>
+      </div>
+
+      <div class="filter-tabs" id="gallery-filter-tabs" style="margin-bottom:32px;"></div>
+      <div class="gallery-grid" id="gallery-grid"></div>
+    </div>
+  </section>
+
+  <!-- BIZ HAQIMIZDA -->
+  <section id="biz-haqimizda" class="section section--white">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-collage reveal">
+          <img class="about-collage__main" src="assets/images/hero-national.jpg" alt="Nargiza Atelye merosi" />
+          <div class="about-collage__side">
+            <img src="assets/images/fabric-flatlay.jpg" alt="Sifatli matolar" />
+            <img src="assets/images/atelier-mannequin-silk.jpg" alt="Atelye muhiti" />
+          </div>
+        </div>
+
+        <div class="reveal">
+          <div class="eyebrow" style="margin-bottom:10px;">Bizning Hikoyamiz</div>
+          <h2 class="section-title" style="text-align:left;">NARGIZA ATELYE haqida</h2>
+          <p id="about-story-text" style="color:var(--brown); font-size:16px; line-height:1.78;"></p>
+          <p style="color:var(--brown-muted); font-size:14.5px;">Bizning maqsadimiz — har bir mijoz uchun uning didi va o‘lchamlariga mos, sifatli va nafis kiyimlar hamda uyingizga iliqlik ulashuvchi pardalar yaratish.</p>
+
+          <div class="pillars-grid">
+            <div class="pillar"><h4>Tikuvchilik tajribasi</h4><p>10 yildan ortiq professional bichim va kutyure amaliyoti.</p></div>
+            <div class="pillar"><h4>Sifatli matolar</h4><p>Tabiiy ipak, zig‘ir, baxmal, dantel, atlas va adras kolleksiyalari.</p></div>
+            <div class="pillar"><h4>Individual yondashuv</h4><p>Har bir mijoz qomati va didiga mos shaxsiy eskiz hamda maslahat.</p></div>
+            <div class="pillar"><h4>Professional tikuvchilik</h4><p>Ichki choklardan tortib tugma va marvaridlargacha mukammal sifat.</p></div>
+            <div class="pillar" style="grid-column:1 / -1;"><h4>Mijozlar mamnuniyati</h4><p>Aniq muddat, shaffof narx va har bir buyurtmada mehr bilan xizmat ko‘rsatish.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MIJOZLAR FIKRI (Demo carousel) -->
+  <section class="section section--cream">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">Taassurotlar</div>
+        <h2 class="section-title">Mijozlar fikri</h2>
+        <p class="section-desc">Sayt dizayni uchun namuna (demo) ko‘rinishidagi taassurotlar karuseli.</p>
+        <div class="ornament">✦</div>
+      </div>
+
+      <div class="reviews-wrap reveal">
+        <div class="reviews-viewport">
+          <div class="reviews-track" id="reviews-track"></div>
+        </div>
+        <div class="reviews-nav">
+          <button type="button" class="hero-arrow" id="rev-prev" aria-label="Oldingi fikr">‹</button>
+          <button type="button" class="hero-arrow" id="rev-next" aria-label="Keyingi fikr">›</button>
+        </div>
+        <p class="demo-disclaimer">Eslatma: Yuqoridagi izohlar demo/namuna sifatida keltirilgan va haqiqiy mijozlar fikri sifatida taqdim etilmaydi.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ALOQA -->
+  <section id="aloqa" class="section section--white">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">Bog‘lanish</div>
+        <h2 class="section-title">Biz bilan aloqa</h2>
+        <p class="section-desc">Savollaringiz bormi? Buyurtma yoki dizayner konsultatsiyasi uchun murojaat qiling.</p>
+        <div class="ornament">✦</div>
+      </div>
+
+      <div class="contact-grid">
+        <div class="reveal">
+          <div class="contact-cards">
+            <div class="contact-item">
+              <small>Telefon</small>
+              <a id="contact-phone-link" href="tel:+998901234567"><strong id="contact-phone-text">+998 90 123 45 67</strong></a>
+            </div>
+            <div class="contact-item">
+              <small>Ish vaqti</small>
+              <strong id="contact-hours-text">Dushanba – Shanba: 09:00 – 19:00</strong>
+            </div>
+            <div class="contact-item">
+              <small>Telegram</small>
+              <a id="contact-tg-link" href="https://t.me/nargiza_atelye" target="_blank" rel="noopener"><strong id="contact-tg-text">@nargiza_atelye</strong></a>
+            </div>
+            <div class="contact-item">
+              <small>Instagram</small>
+              <a id="contact-ig-link" href="https://instagram.com/nargiza.atelye" target="_blank" rel="noopener"><strong id="contact-ig-text">@nargiza.atelye</strong></a>
+            </div>
+            <div class="contact-item" style="grid-column:1 / -1;">
+              <small>Manzil</small>
+              <strong id="contact-address-text">Andijon shahri, Bobur shoh ko‘chasi, 48-uy (Nafis Dizayn Markazi)</strong>
+            </div>
+          </div>
+
+          <div class="map-frame">
+            <iframe id="contact-map-iframe" title="Nargiza Atelye xaritada" loading="lazy" src="https://maps.google.com/maps?q=Andijan%20Uzbekistan&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+          </div>
+          <div style="text-align:right; margin-top:8px;">
+            <a href="https://maps.google.com/?q=Andijan+Uzbekistan" target="_blank" rel="noopener" style="font-size:12px; color:var(--gold-dark); font-weight:600; text-decoration:underline;">Google Maps da ochish →</a>
+          </div>
+        </div>
+
+        <div class="contact-form-card reveal">
+          <h3 style="font-family:var(--font-serif); font-size:30px; margin:0 0 6px;">Murojaat yuborish</h3>
+          <p style="font-size:14px; color:var(--brown-muted); margin:0 0 22px;">Formani to‘ldiring — mutaxassisimiz sizga tez orada qayta qo‘ng‘iroq qiladi.</p>
+          <form id="contact-form" style="display:flex; flex-direction:column; gap:14px;">
+            <div class="field"><label for="ct-name">Ism familiya</label><input id="ct-name" type="text" class="input-lux" required placeholder="Ismingizni kiriting" /></div>
+            <div class="field"><label for="ct-phone">Telefon raqam</label><input id="ct-phone" type="tel" class="input-lux" required placeholder="+998 90 000 00 00" /></div>
+            <div class="field"><label for="ct-message">Xabar</label><textarea id="ct-message" class="textarea-lux" required placeholder="Ko‘ylak yoki parda bo‘yicha savolingiz..."></textarea></div>
+            <button type="submit" class="btn btn--primary btn--block" style="margin-top:6px;">Xabar yuborish</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="na-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="na-logo">
+            <div class="na-logo__mark">NA</div>
+            <div class="na-logo__text">
+              <span class="na-logo__name" id="brand-name-foot">NARGIZA ATELYE</span>
+              <span class="na-logo__sub" id="foot-slogan">Nafislik har bir chokda!</span>
+            </div>
+          </div>
+          <p>Ayollar uchun nafis liboslar va uyingiz uchun hashamatli pardalar tikish studiyasi. Sizning o‘lchamingiz — bizning san’atimiz.</p>
+          <div class="socials">
+            <a class="social-link" href="https://t.me/nargiza_atelye" target="_blank" rel="noopener" aria-label="Telegram">TG</a>
+            <a class="social-link" href="https://instagram.com/nargiza.atelye" target="_blank" rel="noopener" aria-label="Instagram">IG</a>
+            <a class="social-link" href="tel:+998901234567" aria-label="Telefon">☎</a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Sahifalar</h4>
+          <ul class="footer-links">
+            <li><a href="#bosh-sahifa">Bosh sahifa</a></li>
+            <li><a href="#koylaklar">Ko‘ylaklar</a></li>
+            <li><a href="#olcham">Individual o‘lcham</a></li>
+            <li><a href="#pardalar">Pardalar</a></li>
+            <li><a href="#kalkulyator">Parda hisoblagich</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Ma’lumot</h4>
+          <ul class="footer-links">
+            <li><a href="#biz-haqimizda">Biz haqimizda</a></li>
+            <li><a href="#galereya">Galereya</a></li>
+            <li><a href="#aloqa">Aloqa</a></li>
+            <li><a href="#" data-open-admin>Admin panel</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Bog‘lanish</h4>
+          <ul class="footer-links">
+            <li id="foot-phone">+998 90 123 45 67</li>
+            <li id="foot-hours">Dushanba – Shanba: 09:00 – 19:00</li>
+            <li id="foot-address">Andijon shahri, Bobur shoh ko‘chasi, 48-uy</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 NARGIZA ATELYE. Barcha huquqlar himoyalangan.</span>
+        <span>Nafislik har bir chokda! ✦</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CART DRAWER -->
+  <div class="drawer-wrap" id="cart-drawer">
+    <div class="drawer-backdrop" data-close-drawer></div>
+    <div class="drawer">
+      <div class="drawer__head">
+        <h3>Savatcha</h3>
+        <button type="button" class="icon-btn" data-close-drawer>✕</button>
+      </div>
+      <div class="drawer__body" id="cart-body"></div>
+      <div class="drawer__foot">
+        <div style="display:flex; justify-content:space-between; align-items:baseline; margin-bottom:14px;">
+          <span style="font-size:12px; text-transform:uppercase; letter-spacing:0.14em; color:var(--brown-muted);">Umumiy summa</span>
+          <strong id="cart-total" style="font-family:var(--font-serif); font-size:26px; color:var(--espresso);">0 so‘m</strong>
+        </div>
+        <button type="button" class="btn btn--gold btn--block" id="btn-cart-checkout">Buyurtmani rasmiylashtirish</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- FAVORITES DRAWER -->
+  <div class="drawer-wrap" id="fav-drawer">
+    <div class="drawer-backdrop" data-close-drawer></div>
+    <div class="drawer">
+      <div class="drawer__head">
+        <h3>Sevimlilar</h3>
+        <button type="button" class="icon-btn" data-close-drawer>✕</button>
+      </div>
+      <div class="drawer__body" id="fav-body"></div>
+    </div>
+  </div>
+
+  <!-- SEARCH OVERLAY -->
+  <div class="overlay" id="search-overlay">
+    <div class="modal">
+      <button type="button" class="modal__close" id="btn-close-search">✕</button>
+      <div class="modal__body">
+        <h3 style="font-family:var(--font-serif); font-size:30px; margin:0 0 14px;">Katalog bo‘yicha qidiruv</h3>
+        <input type="search" id="global-search-input" class="input-lux" style="width:100%; font-size:16px; padding:14px 18px;" placeholder="Ko‘ylak, parda yoki mato nomini yozing..." />
+        <div class="search-results" id="global-search-results"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- QUICK VIEW & MEASUREMENT MODAL -->
+  <div class="overlay" id="quickview-overlay">
+    <div class="modal">
+      <button type="button" class="modal__close" id="btn-close-qv">✕</button>
+      <div class="modal__body" id="quickview-body"></div>
+    </div>
+  </div>
+
+  <!-- CHECKOUT MODAL -->
+  <div class="overlay" id="checkout-overlay">
+    <div class="modal modal--sm">
+      <button type="button" class="modal__close" id="btn-close-co">✕</button>
+      <div class="modal__body">
+        <div class="eyebrow" style="margin-bottom:6px;">Buyurtma</div>
+        <h3 style="font-family:var(--font-serif); font-size:32px; margin:0 0 16px;">Buyurtmani tasdiqlash</h3>
+        <div id="checkout-summary" style="background:var(--bg-white); border:1px solid var(--border-soft); border-radius:12px; padding:14px 16px; margin-bottom:18px;"></div>
+        <form id="checkout-form" style="display:flex; flex-direction:column; gap:12px;">
+          <div class="field"><label for="co-name">Ism familiya *</label><input id="co-name" class="input-lux" required placeholder="Ism familiyangiz" /></div>
+          <div class="field"><label for="co-phone">Telefon raqam *</label><input id="co-phone" type="tel" class="input-lux" required placeholder="+998 90 123 45 67" /></div>
+          <div class="field"><label for="co-address">Manzil *</label><input id="co-address" class="input-lux" required placeholder="Shahar, ko‘cha, uy raqami" /></div>
+          <div class="field">
+            <label for="co-type">Buyurtma turi</label>
+            <select id="co-type" class="select-lux">
+              <option>Savatcha buyurtmasi</option>
+              <option>Ko‘ylak buyurtmasi</option>
+              <option>Individual tikuv buyurtmasi</option>
+              <option>Parda buyurtmasi</option>
+              <option>To‘y libosi buyurtmasi</option>
+              <option>Umumiy buyurtma</option>
+            </select>
+          </div>
+          <div class="admin-form-grid">
+            <div class="field"><label for="co-product">Mahsulot (ixtiyoriy)</label><input id="co-product" class="input-lux" placeholder="Model nomi" /></div>
+            <div class="field"><label for="co-color">Rang</label><input id="co-color" class="input-lux" placeholder="Fil suyagi" /></div>
+          </div>
+          <div class="field"><label for="co-size">O‘lchamlar (agar alohida bo‘lsa)</label><input id="co-size" class="input-lux" placeholder="Masalan: M yoki Ko‘krak 88, Bel 66..." /></div>
+          <div class="field"><label for="co-comment">Qo‘shimcha izoh</label><textarea id="co-comment" class="textarea-lux" placeholder="Muddat, yetkazib berish yoki qo‘shimcha istaklar..."></textarea></div>
+          <button type="submit" class="btn btn--gold btn--block" style="margin-top:6px;">Buyurtmani yuborish</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- ORDER CONFIRMATION MODAL -->
+  <div class="overlay" id="confirm-overlay">
+    <div class="modal modal--sm">
+      <div class="modal__body confirm-box">
+        <div class="confirm-check">✓</div>
+        <h3 style="font-family:var(--font-serif); font-size:34px; margin:0 0 8px;">Buyurtmangiz qabul qilindi!</h3>
+        <p style="font-size:14px; color:var(--brown-muted); margin:0 0 14px;">Buyurtma raqami: <strong id="confirm-order-id" style="color:var(--espresso);">NA-0000</strong></p>
+        <p id="confirm-order-tg" style="font-size:14px; color:var(--brown); margin:0 0 24px;"></p>
+        <button type="button" class="btn btn--primary" id="btn-close-confirm">Bosh sahifaga qaytish</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- GALLERY LIGHTBOX -->
+  <div class="overlay" id="lightbox-overlay">
+    <div class="lightbox-content">
+      <button type="button" class="modal__close" id="lb-close" style="position:fixed; top:20px; right:20px;">✕</button>
+      <button type="button" class="lightbox-nav lightbox-nav--prev" id="lb-prev">‹</button>
+      <img id="lb-img" src="" alt="" />
+      <button type="button" class="lightbox-nav lightbox-nav--next" id="lb-next">›</button>
+      <div class="lightbox-caption">
+        <h4 id="lb-title"></h4>
+        <p id="lb-caption"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- FULLSCREEN ADMIN PANEL -->
+  <div id="admin-overlay" class="admin-overlay" aria-label="Admin panel"></div>
+
+  <!-- Scripts (Ordered, zero build step — works directly in VS Code Live Server or Node.js) -->
+  <script src="js/utils.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/calculator.js"></script>
+  <script src="js/admin.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
